@@ -11,7 +11,8 @@ case study
 |--|--|--|--|--|
 |1.Do you want to work the machine to work on battery?|Yes i want the machine to work on battery|-|-|*|
 |2.Is the machine capable of crushing 2 cups at a time?|No it cannot|-|*|-|
-|3.What is the size of the machine?|
+|3.What must be the size of the machine?|It must be about 3x3x3|-|-|*|
+|4.In how much time it should crush the cup?|It must not take more than 5 seconds for each cup|-|*|-|
 
 
 
