@@ -9,9 +9,9 @@ case study
 
 |QUESTIONS|ANSWERS|Objectives|Functions|Constraints|
 |--|--|--|--|--|
-|1.Size of the machine|2 feet|*|-|-|
-
-
+|1.Do you want to work the machine to work on battery?|Yes i want the machine to work on battery|-|-|*|
+|2.Is the machine capable of crushing 2 cups at a time?|No it cannot|-|*|-|
+|3.What is the size of the machine?|
 
 
 
