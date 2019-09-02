@@ -42,7 +42,7 @@ case study
 1. The cost of the machine should not exceed Rs 4000/-. 
 1. The machine not weigh more than 10kg 
 
-##problem definition version 1.2
+## problem definition version 1.2
 "design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg".
 
 ## FUNCTIONS:-
