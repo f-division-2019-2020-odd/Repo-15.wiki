@@ -51,12 +51,14 @@ A cup crusher is a instrument used for crushing plastic cups so as to decrease t
 |sl no|components or parts used||mechanical/working principle identified|links|
 |--|--|--|--|--|
 | |electronics|mechanical| | |
-|1|
-|2|
-|3|
-|4|
-
-
+|1|12 v dc motor| | | |
+|2| |worm gear box and speed reducer motor | | |
+|3| |ball bearings| | |
+|4| |gear wheels| | |
+|5| |stainless steel blades| | |
+|6| |screws|  | |
+|7| |grinding gears| | |
+|8| |shredder blades| | |
 
 
 
