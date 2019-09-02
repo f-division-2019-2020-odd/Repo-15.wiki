@@ -9,7 +9,7 @@ case study
 |--|--|--|--|--|
 |1.should the machine be power operated or should it be manual?|Yes the machine should be power operated|*|-|-|
 |2.do you want the machine to crush many cups simultaneously?|Not necessarily|-|*|-|
-|3.What must be the size of the machine?|It must not be more than 2x2x2 feet|-|-|*|
+|3.What must be the size of the machine?|It must not be more than 2x2x2m|-|-|*|
 |4.how much time should it take to crush a cup?|It must not take more than 5 seconds for each cup|-|-|*|
 |5.Do you want the machine for indoor use or out door?|I want to use it for Indoor|*|-|-|
 |6.Do you want the machine to be automatic?|No|-|*|-|
