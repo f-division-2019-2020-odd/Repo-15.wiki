@@ -34,16 +34,18 @@ A cup crusher is a instrument used for crushing plastic cups so as to decrease t
 * This is diy shredder which is again made to crush the cups and cans the materials used in this are stainless steel blades,cnc engraving machine,hexagonal steel shaft,inner corner bearings,worm gear box,hand drill,wooden base. 
 
 
+# some existing solutions
+1.![](https://hackaday.com/wp-content/uploads/2019/01/can-crusher-featured.jpg?w=800)
+* At its heart is a 120V AC powered linear actuator, which crushes a can held in a welded steel guide. As the can is crushed it drops into a waiting bin, and when the actuator retracts a fresh can drops down from a hopper. Control is handled by a Raspberry Pi, and there are end sensors for the actuator and an optical sensor for the can hopper. As it stands, once the last can is in place the machine stops due to the optical sensor registering no can in the hopper, but no doubt a software change could cause it to execute a single crush cycle after the last can it detects.
+* This is the video link for the above mentioned machine-https://youtu.be/ECL7-pYDClg
 
+2.automatic can crusher machine
+![](https://i.ytimg.com/vi/Xo8bcKz8fss/maxresdefault.jpg)
+* the youtube link for the above machine -https://youtu.be/Xo8bcKz8fss
 
-
-
-
-
-
-
-
-
+3.manual can crusher
+* ![](https://i.pinimg.com/564x/0c/5e/80/0c5e8079ed6146a3bc13d3da17662f51.jpg)
+* This is a heavy duty can crusher great for any bar, kitchen, or garage. It is made from solid oak wood and stained to a walnut colored finish. This can crusher is handmade. It offers a nice rounded handle for comfort. It is made to be hung on the wall, and is recommended to fasten the studs in the wall.
 
 
 
