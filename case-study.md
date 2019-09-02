@@ -25,7 +25,14 @@ case study
 1. Machine is made with light weight materials.
 
 ## FUNCTIONS:-
-The machine should show alert warnings.
-The machine pushes the cup in a separate container after crushing the cup.
-The machine is made with light weighted materials
+
+1. The machine to must show alert warnings.
+1. The machine pushes the cup in a separate container after crushing the cup.
+1. The machine crushes harder cups.
+
+## CONSTRAINTS:-
+1. Size of the machine is 2x2x2.
+1. Machine is designed for indoor use.
+1. The machine must be designed at the range of 5000 rupees
+
 
