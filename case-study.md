@@ -18,3 +18,14 @@ case study
 |9.Do you want the machine to push the cup in a separate container after crushing the cup?|Yes|-|*|-|
 |10.Do you want the machine to crush the harder cups also?|No|-|*|-|
 |11.Do you want the machine to be made with light weighted materials?|yes|*|-|-|
+
+## OBJECTIVES:-
+1. The machine is designed to work on battery.
+1. Machine is Automatically worked.
+1. Machine is made with light weight materials.
+
+## FUNCTIONS:-
+The machine should show alert warnings.
+The machine pushes the cup in a separate container after crushing the cup.
+The machine is made with light weighted materials
+
