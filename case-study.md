@@ -14,5 +14,5 @@ case study
 |5.Do you want the machine for indoor use or out door?|I want to use it for Indoor|-|-|*|
 |6.Do you want the machine to work automatically or want it manually?|Whichever is more efficient we like to buy that|*|-|-|
 |7.What must be the range of cost of the machine?|It can be about 5000|-|-|*|
-|8.Do you want the machine to show alert warnings?|yes|-|*|-|
+|8.Do you want the machine to show alert warnings?|No|-|*|-|
 |9.Do you want the machine to push the cup in a separate container after crushing the cup?|Yes|*|-|
