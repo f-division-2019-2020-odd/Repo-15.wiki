@@ -33,8 +33,8 @@ case study
 1. The machine  crushes the cups in a perfect manner and reduces the volume by 90%.
 
 ## CONSTRAINTS:-
-1. Size of the machine is 2x2x2.
-1. Machine is designed for indoor use.
-1. The machine must be designed at the range of 5000 rupees
+1. The size of the machine should not exceed 2x2x2m.
+1. The cost of the machine should not exceed Rs 5000/-. 
+
 
 
