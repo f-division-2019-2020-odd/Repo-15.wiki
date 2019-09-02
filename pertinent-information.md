@@ -47,11 +47,14 @@ A cup crusher is a instrument used for crushing plastic cups so as to decrease t
 * ![](https://i.pinimg.com/564x/0c/5e/80/0c5e8079ed6146a3bc13d3da17662f51.jpg)
 * This is a heavy duty can crusher great for any bar, kitchen, or garage. It is made from solid oak wood and stained to a walnut colored finish. This can crusher is handmade. It offers a nice rounded handle for comfort. It is made to be hung on the wall, and is recommended to fasten the studs in the wall.
 
-
-
-
-
-
+# table1:information collected by various sources
+|sl no|components or parts used||mechanical/working principle identified|links|
+|--|--|--|--|--|
+| |electronics|mechanical| | |
+|1|
+|2|
+|3|
+|4|
 
 
 
