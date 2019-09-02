@@ -12,18 +12,38 @@ case study
 |3.What must be the size of the machine?|It must not be more than 2x2x2m|-|-|*|
 |4.how much time should it take to crush a cup?|It must not take more than 5 seconds for each cup|-|-|*|
 |5.Do you want the machine for indoor use or out door?|I want to use it for Indoor|*|-|-|
-|6.Do you want the machine to be automatic?|No|-|*|-|
-|7.how much money can you afford to pay for this machine?|It should not exceed Rs 5000/-|-|-|*|
+|6.do you want the machine to have an added option to function on natural sources of energy?|No|*|-|-|
+|7.how much money can you afford to pay for this machine?|It should not exceed Rs 4000/-|-|-|*|
 |8.Do you want the machine to show alert warnings?|No|-|*|-|
 |9.Do you want the machine to store the crushed cups in some seperate container?|Yes|-|*|-|
 |10.Do you want the machine to crush the harder cups also?|No|-|*|-|
 |11.Do you want the machine to be made of light weight materials?|yes|*|-|-|
 
 ## OBJECTIVES:-
-1. The machine is power operated
+1. The machine is electric power operated
 1. The machine should be designed for use in indoor purpose
-1. The machine should be made by light weight materials.
-1. The machine should have a better build quaility that will ensure its reliability
+1. The machine should be made customer friendly and easy to use.
+1. The machine should have a better build quality that will ensure its reliability.
+
+## prioritising the identified design objectives.
+
+|objectives|electric power operated|indoor purpose|customer friendly|better build quality|total|
+|--|--|--|--|--|--|
+|electric power operated|*****|1|1|1|3|
+|indoor purposes|0|*****|1|1|2|
+|customer friendly|0|0|*****|0|0|
+|better build quality|0|0|1|*****|1|
+
+ ## problem definition version 1.1
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly".
+
+## CONSTRAINTS:-
+1. The size of the machine should not exceed 2x2x2m.
+1. The cost of the machine should not exceed Rs 4000/-. 
+1. The machine not weigh more than 10kg 
+
+##problem definition version 1.2
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg".
 
 ## FUNCTIONS:-
 
@@ -32,9 +52,7 @@ case study
 1. The machine crushes the cups quickly.
 1. The machine  crushes the cups in a perfect manner and reduces the volume by 90%.
 
-## CONSTRAINTS:-
-1. The size of the machine should not exceed 2x2x2m.
-1. The cost of the machine should not exceed Rs 5000/-. 
-
+## problem definition version 1.3
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly,the machine should have a seperate container to store the crushed cups,it must consume less powerand crush the cups in a short interval of time,and reduce the volume to minimum.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg".
 
 
