@@ -16,3 +16,4 @@ case study
 |7.What must be the range of cost of the machine?|It can be about 5000|-|-|*|
 |8.Do you want the machine to show alert warnings?|No|-|*|-|
 |9.Do you want the machine to push the cup in a separate container after crushing the cup?|Yes|*|-|
+|10.Do you want the machine to crush the harder cups also?|No|-|*|-|
