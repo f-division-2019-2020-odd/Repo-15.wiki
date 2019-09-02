@@ -11,3 +11,8 @@ case study
 |2.Is the machine capable of crushing 2 cups at a time?|No it cannot|-|-|*|
 |3.What must be the size of the machine?|It must not be more than 2x2x2 feet|-|-|*|
 |4.In how much time it should crush the cup?|It must not take more than 5 seconds for each cup|-|-|*|
+|5.Do you want the machine for indoor use or out door?|I want to use it for Indoor|-|-|*|
+|6.Do you want the machine to work automatically or want it manually?|Whichever is more efficient we like to buy that|*|-|-|
+|7.What must be the range of cost of the machine?|It can be about 5000|-|-|*|
+|8.Do you want the machine to show alert warnings?|yes|-|*|-|
+|9.Do you want the machine to push the cup in a separate container after crushing the cup?|Yes|*|-|
