@@ -20,15 +20,17 @@ case study
 |11.Do you want the machine to be made of light weight materials?|yes|*|-|-|
 
 ## OBJECTIVES:-
-1. The machine is designed to work on battery.
-1. Machine is Automatically worked.
-1. Machine is made with light weight materials.
+1. The machine is power operated
+1. The machine should be designed for use in indoor purpose
+1. The machine should be made by light weight materials.
+1. The machine should have a better build quaility that will ensure its reliability
 
 ## FUNCTIONS:-
 
-1. The machine to must show alert warnings.
-1. The machine pushes the cup in a separate container after crushing the cup.
-1. The machine crushes harder cups.
+1. The machine stores the crushed cups in a seperate container
+1. The machine must consume less power.
+1. The machine crushes the cups quickly.
+1. The machine  crushes the cups in a perfect manner and reduces the volume by 90%.
 
 ## CONSTRAINTS:-
 1. Size of the machine is 2x2x2.
