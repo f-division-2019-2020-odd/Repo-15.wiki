@@ -52,10 +52,10 @@ A cup crusher is a instrument used for crushing plastic cups so as to decrease t
 |--|--|--|--|--|
 | |electronics|mechanical| | |
 |1|12 v dc motor| |A device which converts electrical energy into mechanical energy |https://youtu.be/LAtPHANEfQo |
-|2| |worm gear box and speed reducer motor | A device which reduces rotational speed and increases torque| |
-|3| |ball bearings|to provide friction| |
-|4| |screws| to connect the machines| |
-|5| |grinding gears|Gear grinding is used to remove surface materials on a gear blank through abrasion| |
+|2| |worm gear box and speed reducer motor | A device which reduces rotational speed and increases torque|https://youtu.be/3RRaq2kY35o|
+|3| |ball bearings|to provide friction|*|
+|4| |screws| to connect the machines|*|
+|5| |grinding gears|Gear grinding is used to remove surface materials on a gear blank through abrasion|https://youtu.be/UJiMvDEKhxA|
 |6| |shredder blades| for crushing |https://youtu.be/AE-TuQ_6F2I|
 
 
