@@ -44,7 +44,7 @@ case study
 1. The machine should not crush the cups which weigh more than 100gms
 
 ## problem definition version 1.2
-"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg".
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg and the machine should not crush the cups which weigh more than 100gms".
 
 ## FUNCTIONS:-
 
@@ -54,6 +54,6 @@ case study
 1. The machine  crushes the cups in a perfect manner and reduces the volume by 90%.
 
 ## problem definition version 1.3
-"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly,the machine should have a seperate container to store the crushed cups,it must consume less powerand crush the cups in a short interval of time,and reduce the volume to minimum.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg".
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor puposes,the machine should have a better build quality,and it should be customer friendly,the machine should have a seperate container to store the crushed cups,it must consume less powerand crush the cups in a short interval of time,and reduce the volume to minimum.The dimensions of the machine should not be more than 2x2x2m,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg and the machine should not crush the cups which weigh more than 100gms".
 
 
