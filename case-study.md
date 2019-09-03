@@ -1,9 +1,9 @@
 case study
 
-* 1.Need statement:-
-* 2.Designers
-* 3.clients
-* 4.users
+* 1.Need statement:cup crusher
+* 2.Designers:vinay,abhishekh,jagadish,vinayak
+* 3.clients:canteen
+* 4.users:canteen
 
 |QUESTIONS|ANSWERS|Objectives|Functions|Constraints|
 |--|--|--|--|--|
