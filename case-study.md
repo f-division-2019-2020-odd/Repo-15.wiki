@@ -3,7 +3,7 @@ case study
 * 1.Need statement:cup crusher
 * 2.Designers:vinay,abhishekh,jagadish,vinayak
 * 3.clients:canteen
-* 4.users:canteen
+* 4.users:canteen workers
 
 |QUESTIONS|ANSWERS|Objectives|Functions|Constraints|
 |--|--|--|--|--|
