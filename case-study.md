@@ -19,6 +19,7 @@ case study
 |10.Do you want the machine to crush the harder cups also?|No|-|*|-|
 |11.Do you want the machine to be made of light weight materials?|yes|*|-|-|
 
+
 ## OBJECTIVES:-
 1. The machine is electric power operated
 1. The machine should be designed for use in indoor purpose
