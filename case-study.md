@@ -18,7 +18,7 @@ case study
 |9.Do you want the machine to store the crushed cups in some seperate container?|Yes|-|*|-|
 |10.Do you want the machine to crush the harder cups also?|No|-|*|-|
 |11.Do you want the machine to be made of light weight materials?|yes|*|-|-|
-
+|12.Do you want the machine to have a storage?|yes|-|*|-|
 
 ## OBJECTIVES:-
 1. The machine is electric power operated
@@ -52,8 +52,9 @@ case study
 1. The machine stores the crushed cups in a seperate container
 1. The machine should show alert warnings
 1. The machine should reduce the volume of the cups by 90%
+1. the machine should store the cups before they are crushed.
 
 ## problem definition version 1.3
-"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor purposes,the machine should have a better build quality,and it should be customer friendly,the machine should have a seperate container to store the crushed cups,it must show alert warnings,and it must reduce the volume of the cups by 90%.The dimensions of the machine should not be more than 2x2x2feet,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg and the machine should not take more than 5 seconds to crush each cup".
+"design a cup crusher machine which is electric power operated,the machine should be designed for use in indoor purposes,the machine should have a better build quality,and it should be customer friendly,the machine should have a seperate container to store the crushed cups,it must show alert warnings,and it must reduce the volume of the cups by 90%.The dimensions of the machine should not be more than 2x2x2feet,the cost of the machine should not exceed Rs4000/-and the machine should not weigh more than 10kg and the machine should not take more than 5 seconds to crush each cup,the machine should store the cups before they are crushed.".
 
 
