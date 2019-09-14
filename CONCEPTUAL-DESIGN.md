@@ -29,7 +29,7 @@ FUNCTION TREE
 |![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/CUP%20CRUSHER.png?raw=true) |
 
 ### GLASS BOX DIAGRAM
-|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/Blank%20Diagram.png?raw=true) |
+|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/Blank%20Diagram%20(1).png?raw=true) |
 
 
 
