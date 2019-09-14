@@ -11,3 +11,11 @@ PROBLEM DEFINITION
 |4|
 
 
+
+
+LISTING THE FUNCTIONS
+
+
+|1.Accepting users commands|
+|2.
+
