@@ -13,9 +13,20 @@ PROBLEM DEFINITION
 
 
 
+
 LISTING THE FUNCTIONS
 
+|sl.no|Functions|
+|--|--|
+|1.|he machine stores the crushed cups in a separate container.|
+|2.|The machine should show indications.|
+|3.|The machine should reduce the volume of the cups by 90%|
+|4.|the machine should display number of crushed cups.|
 
-|1.Accepting users commands|
-|2.
+
+
+FUNCTION TREE
+
+
+
 
