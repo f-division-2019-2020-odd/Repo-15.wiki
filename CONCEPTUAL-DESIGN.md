@@ -1,4 +1,4 @@
-PROBLEM DEFINITION
+## PROBLEM DEFINITION
 "design a cup crusher machine which is be portable,the machine should be designed for indoor usage,the machine should be durable ,and it should be user friendly,the machine should have a seperate container to store the crushed cups,it must show indications,and it must reduce the volume of the cups by 90%, the machine should display the number of cups crushed.The dimensions of the machine should not be more than 2x2x2feet,the cost of the machine should not exceed Rs4000/-and the machine should not crush more than one cup at a time and the machine should not take more than 5 seconds to crush each cup.".
 
 
@@ -9,13 +9,15 @@ PROBLEM DEFINITION
 |2|cups|crushed cups|
 |3|commands|actions|
 
+
+## BLACK BOX DIAGRAM REPRESENTATION OF INPUTS AND OUTPUTS
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/black.png?raw=true)
 
 
 
 
 
-LISTING THE FUNCTIONS
+## LISTING THE FUNCTIONS
 
 |sl.no|Functions|
 |--|--|
@@ -26,13 +28,13 @@ LISTING THE FUNCTIONS
 
 
 
-FUNCTION TREE
+## FUNCTION TREE
 |![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/CUP%20CRUSHER.png?raw=true) |
 
 ### GLASS BOX DIAGRAM
 |![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/Blank%20Diagram%20(1).png?raw=true) |
 
-MORPHOLOGICAL CHART
+## MORPHOLOGICAL CHART
 
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--|--|--|--|--|
