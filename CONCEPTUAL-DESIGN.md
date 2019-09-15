@@ -8,7 +8,8 @@ PROBLEM DEFINITION
 |1|electrical energy|heat and sound energy|
 |2|cups|crushed cups|
 |3|commands|actions|
-|4|
+
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/black.png?raw=true)
 
 
 
