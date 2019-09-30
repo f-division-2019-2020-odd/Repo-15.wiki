@@ -11,8 +11,7 @@
 
 
 ## BLACK BOX DIAGRAM REPRESENTATION OF INPUTS AND OUTPUTS
-![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/black.png?raw=true)
-
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/BLACK%20BOX.png?raw=true)
 
 
 
@@ -21,10 +20,10 @@
 
 |sl.no|Functions|
 |--|--|
-|1.|The machine stores the crushed cups in a separate container.|
-|2.|The machine should show indications.|
-|3.|The machine should reduce the volume of the cups by 90%|
-|4.|the machine should display number of crushed cups.|
+|1.|The machine should reduce the volume of the cups by 90%.|
+|2.|The machine should display number of crushed cups.|
+|3.|The machine should show indications.|
+|4.|The machine stores the crushed cups in a separate container|
 
 
 
