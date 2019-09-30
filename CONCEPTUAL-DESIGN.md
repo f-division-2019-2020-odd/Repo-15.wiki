@@ -48,8 +48,11 @@ CONCEPT 1
 
 
 CONCEPT 2
+
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/IMG_20190930_073434.jpg?raw=true)
 
+CONCEPT 3
 
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/IMG_20190930_073451.jpg?raw=true)
 
 
