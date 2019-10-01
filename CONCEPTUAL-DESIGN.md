@@ -75,9 +75,9 @@ CONCEPT 4
 |INDOOR USABLE|3|-|+|DATUM|++|
 |USER FRIENDLY|2|-|+|DATUM|++|
 |DURABLE|1|-|--|DATUM|+
-|+SCORE|0|8||5|11|
-|-SCORE|0|6||10|4|
-|TOTAL|0|2||-5|7|
+|+SCORE|0|8|5|0|11|
+|-SCORE|0|6|10|0|4|
+|TOTAL|0|2|-5|0|7|
 
 ## *The best concept selected is _Design idea 4_
 
