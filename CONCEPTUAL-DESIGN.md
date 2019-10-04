@@ -20,10 +20,10 @@
 
 |sl.no|Functions|
 |--|--|
-|1.|The machine should reduce the volume of the cups by 90%.|
-|2.|The machine should display number of crushed cups.|
-|3.|The machine should show indications.|
-|4.|The machine stores the crushed cups in a separate container|
+|1.|the machine accepts the cups.|
+|2.|The machine should reduce the volume of the cups by 90%.|
+|3.|The machine shows indications.|
+|4.|The machine stores the crushed cups in a separate container.|
 
 
 
