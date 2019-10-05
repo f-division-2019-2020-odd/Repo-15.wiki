@@ -19,29 +19,37 @@
 ### Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
 1.INPUT UNIT
+
 |--|CRUSHING UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
+|--|--|--|--|
 |ENERGY|--|--|--|
-|MATERIAL|
-|DATA|
-|SPATIAL|
+|MATERIAL|--|--|--|
+|DATA|--|--|--|
+|SPATIAL|--|--|--|
 
 2.CRUSHING UNIT
+
 |--|INPUT UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
-|ENERGY|
-|MATERIAL|
-|DATA|
-|SPATIAL|
+|--|--|--|--|
+|ENERGY|--|--|--|
+|MATERIAL|--|--|--|
+|DATA|--|--|--|
+|SPATIAL|--|--|--|
 
 3.DISPENSING AND STORING UNIT
+
 |--|INPUT UNIT|CRUSHING UNIT|INDICATION UNIT|
-|ENERGY|
-|MATERIAL|
-|DATA|
-|SPATIAL|
+|--|--|--|--|
+|ENERGY|--|--|--|
+|MATERIAL|--|--|--|
+|DATA|--|--|--|
+|SPATIAL|--|--|--|
 
 4.INDICATION UNIT
+
 |--|INPUT UNIT|DISPENSING AND STORING UNIT|CRUSHING UNIT|
-|ENERGY|
-|MATERIAL|
-|DATA|
-|SPATIAL|
+|--|--|--|--|
+|ENERGY|--|--|--|
+|MATERIAL|--|--|--|
+|DATA|--|--|--|
+|SPATIAL|--|--|--|
