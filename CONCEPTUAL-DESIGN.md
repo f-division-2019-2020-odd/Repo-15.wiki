@@ -30,7 +30,7 @@
 ## FUNCTION TREE
 |![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/Copy%20of%20AAA%20(2).png?raw=true)|
 ### GLASS BOX DIAGRAM
-|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/Blank%20Diagram%20(1).png?raw=true) |
+|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/glass%20box%202.png?raw=true) |
 
 ## MORPHOLOGICAL CHART
 
