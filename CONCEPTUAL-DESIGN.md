@@ -42,8 +42,7 @@
 |DISPLAYING THE CRUSHED CUPS|ON DIGITAL BOARDS|
 
 CONCEPT 1
-|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/IMG_20190930_073425.jpg?raw=true)|
-
+|![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/con%201.jpg?raw=true)|
 
 CONCEPT 2
 
