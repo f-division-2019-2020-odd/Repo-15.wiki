@@ -22,34 +22,34 @@
 
 |--|CRUSHING UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
 |--|--|--|--|
-|ENERGY|--|--|--|
-|MATERIAL|--|--|--|
-|DATA|--|--|--|
-|SPATIAL|--|--|--|
+|ENERGY|yes|no|no|
+|MATERIAL|yes|yes|no|
+|DATA|no|no|yes|
+|SPATIAL|yes|yes|no|
 
 2.CRUSHING UNIT
 
 |--|INPUT UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
 |--|--|--|--|
-|ENERGY|--|--|--|
-|MATERIAL|--|--|--|
-|DATA|--|--|--|
-|SPATIAL|--|--|--|
+|ENERGY|yes|yes|no|
+|MATERIAL|yes|--|--|
+|DATA|no|--|--|
+|SPATIAL|yes|--|--|
 
 3.DISPENSING AND STORING UNIT
 
 |--|INPUT UNIT|CRUSHING UNIT|INDICATION UNIT|
 |--|--|--|--|
-|ENERGY|--|--|--|
-|MATERIAL|--|--|--|
-|DATA|--|--|--|
-|SPATIAL|--|--|--|
+|ENERGY|no|--|--|
+|MATERIAL|yes|--|--|
+|DATA|no|--|--|
+|SPATIAL|yes|--|--|
 
 4.INDICATION UNIT
 
 |--|INPUT UNIT|DISPENSING AND STORING UNIT|CRUSHING UNIT|
 |--|--|--|--|
-|ENERGY|--|--|--|
-|MATERIAL|--|--|--|
-|DATA|--|--|--|
-|SPATIAL|--|--|--|
+|ENERGY|no|--|--|
+|MATERIAL|no|--|--|
+|DATA|yes|--|--|
+|SPATIAL|no|--|--|
