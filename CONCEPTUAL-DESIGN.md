@@ -52,8 +52,7 @@ CONCEPT 3
 |![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/con%203.jpg?raw=true)|
 CONCEPT 4
 
-![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/IMG_20190930_073649.jpg?raw=true)
-
+!![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/con%204%20(2).jpg?raw=true)|
 
 |OBJECTIVES|WEIGHTAGE|
 |--|--|
