@@ -1,5 +1,5 @@
 ## bill of materials
-|sl no|part name|material with which the part is made of|description about the part|quatity required|fabrication process if needed|
+|sl no|part name|material with which the part is made of|description about the part|quantity required|fabrication process if needed|
 |--|--|--|--|--|--|
 |1|dispensing container|plastic buckets|tough|4|--|
 |2|dc motor|-| of rpm=|4|through clamps|
@@ -14,4 +14,5 @@
 |11|usb cable|-|for connecting arduino with pc|1|-|
 |12|led|-|red|1|-|
 |13|battery|-|5v,12v|1 each|-|
+|14|single stranded wire|-|for circuit connections|-|-|
 
