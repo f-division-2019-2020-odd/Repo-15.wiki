@@ -1,3 +1,17 @@
 ## bill of materials
 |sl no|part name|material with which the part is made of|description about the part|quatity required|fabrication process if needed|
-|1|container|plastic buckets|tough|4|--|
+|--|--|--|--|--|--|
+|1|dispensing container|plastic buckets|tough|4|--|
+|2|dc motor|-| of rpm=|4|through clamps|
+|3|linkers|fibre|high tensile strength|8|through nuts and bolts|
+|4|clamps|metal|-|4|nails|
+|5|cup holder|wooden|strong,tough|4|nails|
+|6|pan(board)|wooden|strong,round shape|1|nails|
+|7|stand|wooden|tough,strong|1|nails|
+|8|micro controller|-|arduino mega 2560|1|-|
+|9|bread board|-|440 pts|1|-|
+|10|relay module|-|2 channel|1|-|
+|11|usb cable|-|for connecting arduino with pc|1|-|
+|12|led|-|red|1|-|
+|13|battery|-|5v,12v|1 each|-|
+
