@@ -1,5 +1,5 @@
 ## PROBLEM DEFINITION
-"design a cup crusher machine which is be portable,the machine should be designed for indoor usage,the machine should be durable ,and it should be user friendly,the machine should have a seperate container to store the crushed cups,it must show indications,and it must reduce the volume of the cups by 90%, the machine should display the number of cups crushed.The dimensions of the machine should not be more than 2x2x2feet,the cost of the machine should not exceed Rs4000/-and the machine should not crush more than one cup at a time and the machine should not take more than 5 seconds to crush each cup.".
+"design a cup crusher machine which is be portable,the machine should be designed for indoor usage,the machine should be durable ,and it should be user friendly,the machine should have a seperate container to store the crushed cups,it must show indications,and it must reduce the volume of the cups by 90%..The dimensions of the machine should not be more than 2x2x2feet,the cost of the machine should not exceed Rs4000/-and the machine should not crush more than one cup at a time and the machine should not take more than 5 seconds to crush each cup.".
 
 
 
