@@ -16,3 +16,14 @@
 |13|battery|-|5v,12v|1 each|-|
 |14|single stranded wire|-|for circuit connections|-|-|
 
+
+
+                             
+
+
+
+
+
+                   FLOWCHART OF ENTIRE SUBSYTEM
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/NEW.jpg)
+
