@@ -37,4 +37,4 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/intake%20unit.png?raw=true)
 
                     FLOWCHART OF CRUSHING UNIT
-![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/newcrushingunitnow.png?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/latestcrushingunit.png?raw=true)
