@@ -20,8 +20,11 @@
                   circuit diagram for DC MOTOR
  ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/dc%20motor.png?raw=true)
 
-          circuit digram for indication unit through led
+                  circuit digram for indication unit through led
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/led.png?raw=true)
+
+                  circuit digram for indication unit through led
+![](circuit digram for indication unit through led)
 
 
 
