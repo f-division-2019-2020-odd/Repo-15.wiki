@@ -17,8 +17,8 @@
 |14|single stranded wire|-|for circuit connections|-|-|
 
 
-                  circuit diagram for intake unit
- 
+                  circuit diagram for DC MOTOR
+ ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/dc%20motor.png?raw=true)
 
 
 
