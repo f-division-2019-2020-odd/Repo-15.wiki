@@ -26,6 +26,9 @@
                   circuit digram for indication unit through buzzer
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/buzzer.png?raw=true)
 
+                  circuit digram for the entire system
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/entire%20system.png?raw=true)
+
 
 
 
