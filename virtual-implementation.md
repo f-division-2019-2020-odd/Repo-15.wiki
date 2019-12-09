@@ -45,5 +45,5 @@
                     FLOWCHART OF INDICATION UNIT
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/indication%20unit.png?raw=true)
 
-                      FLOWCHART OF entire system
+                      FLOWCHART OF ENTIRE SYSTEM
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/entiresubsystem.png?raw=true)
