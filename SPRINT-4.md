@@ -1,15 +1,17 @@
 # BUILDING PHASE
-## a)SUBSYSTEM NAME:INTAKE UNIT
+## a)SUBSYSTEM NAME:INDICATION UNIT
 ## b)FABRICATION PLAN
-* this includes fixing of componenet made for storing the uncrushed cups which will be sent for crushing.
-* this component is fabricated by making two compartments in it by cutting it in the required dimensions. 
-## C)INTERACTION ASPECT DETAILS
-1.INPUT UNIT
+* this includes a LED which is made to blink and a buzzer which is made to beep after the cup is crushed as an indication for the user.
+* this is process is controlled by arduino.
 
-|--|CRUSHING UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
+## C)INTERACTION ASPECT DETAILS
+
+4.INDICATION UNIT
+
+|--|INPUT UNIT|DISPENSING AND STORING UNIT|CRUSHING UNIT|
 |--|--|--|--|
-|ENERGY|yes|no|no|
-|MATERIAL|yes|yes|no|
-|DATA|no|no|yes|
-|SPATIAL|yes|yes|no|
+|ENERGY|no|no|no|
+|MATERIAL|no|no|no|
+|DATA|yes|yes|yes|
+|SPATIAL|no|no|no|
 
