@@ -24,6 +24,7 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/led.png?raw=true)
 
                   circuit digram for indication unit through buzzer
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/buzzer.png?raw=true)
 
 
 
