@@ -5,12 +5,11 @@
 * after the cups are dispensed the cups are made to fall in the box so that they are collected systematically.
  
 ## C)INTERACTION ASPECT DETAILS
-1.INPUT UNIT
+3.DISPENSING AND STORING UNIT
 
-|--|CRUSHING UNIT|DISPENSING AND STORING UNIT|INDICATION UNIT|
+|--|INPUT UNIT|CRUSHING UNIT|INDICATION UNIT|
 |--|--|--|--|
-|ENERGY|yes|no|no|
+|ENERGY|no|yes|no|
 |MATERIAL|yes|yes|no|
 |DATA|no|no|yes|
 |SPATIAL|yes|yes|no|
-
