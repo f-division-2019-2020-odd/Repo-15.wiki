@@ -28,3 +28,23 @@ pinMode(10,OUTPUT);
   Serial.begin(9600);
 
 }
+
+void loop()
+
+{
+
+digitalWrite(10,HIGH);
+
+  delay(1000);
+
+  tone(buzzer, 450);
+
+  delay(500);
+
+  noTone(buzzer);
+
+  digitalWrite(10,LOW);
+
+  delay(1000);
+
+}
