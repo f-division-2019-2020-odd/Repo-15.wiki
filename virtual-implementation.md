@@ -38,3 +38,6 @@
 
                     FLOWCHART OF CRUSHING UNIT
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/latestcrushingunit.png?raw=true)
+
+                   FLOWCHART OF DISPENSING UNIT
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/dispensing%20unit.png?raw=true)
