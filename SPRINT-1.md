@@ -18,5 +18,7 @@
 
 ## TESTING PHASE
 1.functionality test:the subsystem is efficient enough to transfer the cups from intake to the crushing part.
+
 2.integration test:the subsytem appropriately integrates with the machine and does not obstruct any other process of the machine.
+
 3.performance test:this subsytem works perfectly fine for the buitl machine as we have tested it for several times.
