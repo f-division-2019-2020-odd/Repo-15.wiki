@@ -34,5 +34,6 @@ void loop()
   delay(6000);
 }
 
-## e)IMAGE OF THE BUILT SYSTEM
+## e)IMAGE OF THE BUILT SUBSYSTEM
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/CRUSHINGIMAGE.jpeg?raw=true)
 
