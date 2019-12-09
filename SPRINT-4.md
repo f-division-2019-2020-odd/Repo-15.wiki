@@ -15,3 +15,12 @@
 |DATA|yes|yes|yes|
 |SPATIAL|no|no|no|
 
+## d)code
+int buzzer = 8;
+
+void setup() {
+  // put your setup code here, to run once:
+
+pinMode(10,OUTPUT);
+  Serial.begin(9600);
+}
