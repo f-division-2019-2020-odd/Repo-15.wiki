@@ -39,7 +39,9 @@ void loop()
 
 ## TESTING PHASE
 1.functionality test report:this subsystem works smoothly as we have attached another componenet to the rack which has ball bearings and hence does not put much pressure on the dc motor to rotate and crush the cups.
+
 2.integration test report :the subsystem integrates perfectly with the entire system.
+
 3.performance test report:the rack and pinion mechanism applied is appropriate for this machine because the rotatory motion is converted to the linear motion and the the weights attached to the pinion do not change the direction where as it might have caused some problem if we had used crank and rocker mechanism.
 
 
