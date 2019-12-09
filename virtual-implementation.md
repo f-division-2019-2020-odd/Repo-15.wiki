@@ -33,5 +33,8 @@
 
 
 
-                   FLOWCHART OF INTAKE UNIT
+                    FLOWCHART OF INTAKE UNIT
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/intake%20unit.png?raw=true)
+
+                    FLOWCHART OF CRUSHING UNIT
+https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/crushing%20unit.png?raw=true
