@@ -22,5 +22,5 @@
 
 
 
-                   FLOWCHART OF intake unit
+                   FLOWCHART OF INTAKE UNIT
 ![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/intake%20unit.png?raw=true)
