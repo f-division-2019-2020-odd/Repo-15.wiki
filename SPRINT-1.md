@@ -13,3 +13,6 @@
 |DATA|no|no|yes|
 |SPATIAL|yes|yes|no|
 
+## E)IMAGE OF BUILT SUBSYSTEM
+![](https://github.com/f-division-2019-2020-odd/Repo-15/blob/master/WhatsApp%20Image%202019-12-09%20at%2023.27.06.jpeg?raw=true)
+
